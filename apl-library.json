@@ -1,20 +1,20 @@
 {
-  "name": "blockkit",
-  "package": "blockkit",
-  "version": "1.0.0",
-  "title": "مكتبة blockkit — مكتبة blockkit للغة APL للغة APL",
-  "description": "مكتبة blockkit للغة APL. كلمات عربية للغة APL تلف حزمة blockkit.",
-  "entry": "blockkit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "blockkit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "blockkit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-blockkit"
+ "name": "blockkit",
+ "package": "blockkit",
+ "version": "1.0.0",
+ "title": "مكتبة blockkit للغة APL",
+ "description": "مكتبة blockkit للغة APL. كلمات عربية للغة APL تلف حزمة blockkit.",
+ "entry": "blockkit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "blockkit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "blockkit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-blockkit"
 }
