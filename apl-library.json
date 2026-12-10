@@ -3,7 +3,7 @@
  "package": "blockkit",
  "version": "1.0.0",
  "title": "مكتبة blockkit للغة APL",
- "description": "مكتبة blockkit للغة APL. كلمات عربية للغة APL تلف حزمة blockkit.",
+ "description": "بناء واجهات Block Kit بأسماء عربية: حدود الاستعلام، وعدد العناصر المختارة.",
  "entry": "blockkit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
